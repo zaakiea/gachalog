@@ -1,0 +1,3265 @@
+{
+  "generatedAt": "2026-12-05T09:45:18.516Z",
+  "source": {
+    "metadata": "Yatta API",
+    "assets": "https://enka.network/ui"
+  },
+  "items": {
+    "11301": {
+      "id": "11301",
+      "name": "Cool Steel",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Sword_Steel",
+      "splash": null
+    },
+    "11302": {
+      "id": "11302",
+      "name": "Harbinger of Dawn",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Sword_Dawn",
+      "splash": null
+    },
+    "11303": {
+      "id": "11303",
+      "name": "Traveler's Handy Sword",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Sword_Traveler",
+      "splash": null
+    },
+    "11304": {
+      "id": "11304",
+      "name": "Dark Iron Sword",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Sword_Darker",
+      "splash": null
+    },
+    "11305": {
+      "id": "11305",
+      "name": "Fillet Blade",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Sword_Sashimi",
+      "splash": null
+    },
+    "11306": {
+      "id": "11306",
+      "name": "Skyrider Sword",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Sword_Mitsurugi",
+      "splash": null
+    },
+    "11401": {
+      "id": "11401",
+      "name": "Favonius Sword",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Zephyrus",
+      "splash": null
+    },
+    "11402": {
+      "id": "11402",
+      "name": "The Flute",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Troupe",
+      "splash": null
+    },
+    "11403": {
+      "id": "11403",
+      "name": "Sacrificial Sword",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Fossil",
+      "splash": null
+    },
+    "11404": {
+      "id": "11404",
+      "name": "Royal Longsword",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Theocrat",
+      "splash": null
+    },
+    "11405": {
+      "id": "11405",
+      "name": "Lion's Roar",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Rockkiller",
+      "splash": null
+    },
+    "11406": {
+      "id": "11406",
+      "name": "Prototype Rancour",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Proto",
+      "splash": null
+    },
+    "11407": {
+      "id": "11407",
+      "name": "Iron Sting",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Exotic",
+      "splash": null
+    },
+    "11408": {
+      "id": "11408",
+      "name": "Blackcliff Longsword",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Blackrock",
+      "splash": null
+    },
+    "11409": {
+      "id": "11409",
+      "name": "The Black Sword",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Bloodstained",
+      "splash": null
+    },
+    "11410": {
+      "id": "11410",
+      "name": "The Alley Flash",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Outlaw",
+      "splash": null
+    },
+    "11412": {
+      "id": "11412",
+      "name": "Sword of Descension",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Psalmus",
+      "splash": null
+    },
+    "11413": {
+      "id": "11413",
+      "name": "Festering Desire",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Magnum",
+      "splash": null
+    },
+    "11414": {
+      "id": "11414",
+      "name": "Amenoma Kageuchi",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Bakufu",
+      "splash": null
+    },
+    "11415": {
+      "id": "11415",
+      "name": "Cinnabar Spindle",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Opus",
+      "splash": null
+    },
+    "11416": {
+      "id": "11416",
+      "name": "Kagotsurube Isshin",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Youtou",
+      "splash": null
+    },
+    "11417": {
+      "id": "11417",
+      "name": "Sapwood Blade",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Arakalari",
+      "splash": null
+    },
+    "11418": {
+      "id": "11418",
+      "name": "Xiphos' Moonlight",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Pleroma",
+      "splash": null
+    },
+    "11422": {
+      "id": "11422",
+      "name": "Toukabou Shigure",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Kasabouzu",
+      "splash": null
+    },
+    "11424": {
+      "id": "11424",
+      "name": "Wolf-Fang",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Boreas",
+      "splash": null
+    },
+    "11425": {
+      "id": "11425",
+      "name": "Finale of the Deep",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Vorpal",
+      "splash": null
+    },
+    "11426": {
+      "id": "11426",
+      "name": "Fleuve Cendre Ferryman",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Machination",
+      "splash": null
+    },
+    "11427": {
+      "id": "11427",
+      "name": "The Dockhand's Assistant",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Mechanic",
+      "splash": null
+    },
+    "11428": {
+      "id": "11428",
+      "name": "Sword of Narzissenkreuz",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Purewill",
+      "splash": null
+    },
+    "11430": {
+      "id": "11430",
+      "name": "Sturdy Bone",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Umpakati",
+      "splash": null
+    },
+    "11431": {
+      "id": "11431",
+      "name": "Flute of Ezpitzal",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Isikhulu",
+      "splash": null
+    },
+    "11432": {
+      "id": "11432",
+      "name": "Calamity of Eshu",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_SacrificialNgombe",
+      "splash": null
+    },
+    "11433": {
+      "id": "11433",
+      "name": "Serenity's Call",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Ilmarinen",
+      "splash": null
+    },
+    "11434": {
+      "id": "11434",
+      "name": "Moonweaver's Dawn",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Miekka",
+      "splash": null
+    },
+    "11435": {
+      "id": "11435",
+      "name": "Heretic's Molten Blade",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_SerpentTooth",
+      "splash": null
+    },
+    "11436": {
+      "id": "11436",
+      "name": "Emberwell",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_GlintstoneSword",
+      "splash": null
+    },
+    "11437": {
+      "id": "11437",
+      "name": "New Bough",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_SpikedStake",
+      "splash": null
+    },
+    "11438": {
+      "id": "11438",
+      "name": "Silver Light",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Fajian",
+      "splash": null
+    },
+    "11501": {
+      "id": "11501",
+      "name": "Aquila Favonia",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_Falcon",
+      "splash": null
+    },
+    "11502": {
+      "id": "11502",
+      "name": "Skyward Blade",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_Dvalin",
+      "splash": null
+    },
+    "11503": {
+      "id": "11503",
+      "name": "Freedom-Sworn",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_Widsith",
+      "splash": null
+    },
+    "11504": {
+      "id": "11504",
+      "name": "Summit Shaper",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_Kunwu",
+      "splash": null
+    },
+    "11505": {
+      "id": "11505",
+      "name": "Primordial Jade Cutter",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_Morax",
+      "splash": null
+    },
+    "11509": {
+      "id": "11509",
+      "name": "Mistsplitter Reforged",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_Narukami",
+      "splash": null
+    },
+    "11510": {
+      "id": "11510",
+      "name": "Haran Geppaku Futsu",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_Amenoma",
+      "splash": null
+    },
+    "11511": {
+      "id": "11511",
+      "name": "Key of Khaj-Nisut",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_Deshret",
+      "splash": null
+    },
+    "11512": {
+      "id": "11512",
+      "name": "Light of Foliar Incision",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_Ayus",
+      "splash": null
+    },
+    "11513": {
+      "id": "11513",
+      "name": "Splendor of Tranquil Waters",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_Regalis",
+      "splash": null
+    },
+    "11514": {
+      "id": "11514",
+      "name": "Uraku Misugiri",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_Needle",
+      "splash": null
+    },
+    "11515": {
+      "id": "11515",
+      "name": "Absolution",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_Estoc",
+      "splash": null
+    },
+    "11516": {
+      "id": "11516",
+      "name": "Peak Patrol Song",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_XochitlsTube",
+      "splash": null
+    },
+    "11517": {
+      "id": "11517",
+      "name": "Azurelight",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_OuterSword",
+      "splash": null
+    },
+    "11518": {
+      "id": "11518",
+      "name": "Athame Artis",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_Motsognir",
+      "splash": null
+    },
+    "11519": {
+      "id": "11519",
+      "name": "Lightbearing Moonshard",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_SilverwareSaw",
+      "splash": null
+    },
+    "11520": {
+      "id": "11520",
+      "name": "Whitelake Frostfeather",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_Swanlake",
+      "splash": null
+    },
+    "11521": {
+      "id": "11521",
+      "name": "Exaiphanes Blade",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_WeaponQuestSnezhnaya",
+      "splash": null
+    },
+    "11522": {
+      "id": "11522",
+      "name": "Beyond the Chrysalis",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_Samosvist",
+      "splash": null
+    },
+    "12301": {
+      "id": "12301",
+      "name": "Ferrous Shadow",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Claymore_Glaive",
+      "splash": null
+    },
+    "12302": {
+      "id": "12302",
+      "name": "Bloodtainted Greatsword",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Claymore_Siegfry",
+      "splash": null
+    },
+    "12303": {
+      "id": "12303",
+      "name": "White Iron Greatsword",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Claymore_Tin",
+      "splash": null
+    },
+    "12305": {
+      "id": "12305",
+      "name": "Debate Club",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Claymore_Reasoning",
+      "splash": null
+    },
+    "12306": {
+      "id": "12306",
+      "name": "Skyrider Greatsword",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Claymore_Mitsurugi",
+      "splash": null
+    },
+    "12401": {
+      "id": "12401",
+      "name": "Favonius Greatsword",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Zephyrus",
+      "splash": null
+    },
+    "12402": {
+      "id": "12402",
+      "name": "The Bell",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Troupe",
+      "splash": null
+    },
+    "12403": {
+      "id": "12403",
+      "name": "Sacrificial Greatsword",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Fossil",
+      "splash": null
+    },
+    "12404": {
+      "id": "12404",
+      "name": "Royal Greatsword",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Theocrat",
+      "splash": null
+    },
+    "12405": {
+      "id": "12405",
+      "name": "Rainslasher",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Perdue",
+      "splash": null
+    },
+    "12406": {
+      "id": "12406",
+      "name": "Prototype Archaic",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Proto",
+      "splash": null
+    },
+    "12407": {
+      "id": "12407",
+      "name": "Whiteblind",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Exotic",
+      "splash": null
+    },
+    "12408": {
+      "id": "12408",
+      "name": "Blackcliff Slasher",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Blackrock",
+      "splash": null
+    },
+    "12409": {
+      "id": "12409",
+      "name": "Serpent Spine",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Kione",
+      "splash": null
+    },
+    "12410": {
+      "id": "12410",
+      "name": "Lithic Blade",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Lapis",
+      "splash": null
+    },
+    "12411": {
+      "id": "12411",
+      "name": "Snow-Tombed Starsilver",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Dragonfell",
+      "splash": null
+    },
+    "12412": {
+      "id": "12412",
+      "name": "Luxurious Sea-Lord",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_MillenniaTuna",
+      "splash": null
+    },
+    "12414": {
+      "id": "12414",
+      "name": "Katsuragikiri Nagamasa",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Bakufu",
+      "splash": null
+    },
+    "12415": {
+      "id": "12415",
+      "name": "Makhaira Aquamarine",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Pleroma",
+      "splash": null
+    },
+    "12416": {
+      "id": "12416",
+      "name": "Akuoumaru",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Maria",
+      "splash": null
+    },
+    "12417": {
+      "id": "12417",
+      "name": "Forest Regalia",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Arakalari",
+      "splash": null
+    },
+    "12418": {
+      "id": "12418",
+      "name": "Mailed Flower",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Fleurfair",
+      "splash": null
+    },
+    "12424": {
+      "id": "12424",
+      "name": "Talking Stick",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_BeastTamer",
+      "splash": null
+    },
+    "12425": {
+      "id": "12425",
+      "name": "Tidal Shadow",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Vorpal",
+      "splash": null
+    },
+    "12426": {
+      "id": "12426",
+      "name": "\"Ultimate Overlord's Mega Magic Sword\"",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Champion",
+      "splash": null
+    },
+    "12427": {
+      "id": "12427",
+      "name": "Portable Power Saw",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Mechanic",
+      "splash": null
+    },
+    "12430": {
+      "id": "12430",
+      "name": "Fruitful Hook",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Umpakati",
+      "splash": null
+    },
+    "12431": {
+      "id": "12431",
+      "name": "Earth Shaker",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Isikhulu",
+      "splash": null
+    },
+    "12432": {
+      "id": "12432",
+      "name": "Flame-Forged Insight",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Polilith",
+      "splash": null
+    },
+    "12433": {
+      "id": "12433",
+      "name": "Master Key",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_Ilmarinen",
+      "splash": null
+    },
+    "12435": {
+      "id": "12435",
+      "name": "Forged by the Golden Melody",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_EscapeWheel",
+      "splash": null
+    },
+    "12436": {
+      "id": "12436",
+      "name": "Blade of Atonement",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_GlintstoneClaymore",
+      "splash": null
+    },
+    "12501": {
+      "id": "12501",
+      "name": "Skyward Pride",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Claymore_Dvalin",
+      "splash": null
+    },
+    "12502": {
+      "id": "12502",
+      "name": "Wolf's Gravestone",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Claymore_Wolfmound",
+      "splash": null
+    },
+    "12503": {
+      "id": "12503",
+      "name": "Song of Broken Pines",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Claymore_Widsith",
+      "splash": null
+    },
+    "12504": {
+      "id": "12504",
+      "name": "The Unforged",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Claymore_Kunwu",
+      "splash": null
+    },
+    "12510": {
+      "id": "12510",
+      "name": "Redhorn Stonethresher",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Claymore_Itadorimaru",
+      "splash": null
+    },
+    "12511": {
+      "id": "12511",
+      "name": "Beacon of the Reed Sea",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Claymore_Deshret",
+      "splash": null
+    },
+    "12512": {
+      "id": "12512",
+      "name": "Verdict",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Claymore_GoldenVerdict",
+      "splash": null
+    },
+    "12513": {
+      "id": "12513",
+      "name": "Fang of the Mountain King",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Claymore_EmeraldSword",
+      "splash": null
+    },
+    "12514": {
+      "id": "12514",
+      "name": "A Thousand Blazing Suns",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Claymore_RadianceSword",
+      "splash": null
+    },
+    "12515": {
+      "id": "12515",
+      "name": "Gest of the Mighty Wolf",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Claymore_EnsisAquilonis",
+      "splash": null
+    },
+    "12516": {
+      "id": "12516",
+      "name": "A Teaspoon of Transcendence",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Claymore_CrystallineSword",
+      "splash": null
+    },
+    "13301": {
+      "id": "13301",
+      "name": "White Tassel",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Pole_Ruby",
+      "splash": null
+    },
+    "13302": {
+      "id": "13302",
+      "name": "Halberd",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Pole_Halberd",
+      "splash": null
+    },
+    "13303": {
+      "id": "13303",
+      "name": "Black Tassel",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Pole_Noire",
+      "splash": null
+    },
+    "13401": {
+      "id": "13401",
+      "name": "Dragon's Bane",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Stardust",
+      "splash": null
+    },
+    "13402": {
+      "id": "13402",
+      "name": "Prototype Starglitter",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Proto",
+      "splash": null
+    },
+    "13403": {
+      "id": "13403",
+      "name": "Crescent Pike",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Exotic",
+      "splash": null
+    },
+    "13404": {
+      "id": "13404",
+      "name": "Blackcliff Pole",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Blackrock",
+      "splash": null
+    },
+    "13405": {
+      "id": "13405",
+      "name": "Deathmatch",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Gladiator",
+      "splash": null
+    },
+    "13406": {
+      "id": "13406",
+      "name": "Lithic Spear",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Lapis",
+      "splash": null
+    },
+    "13407": {
+      "id": "13407",
+      "name": "Favonius Lance",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Zephyrus",
+      "splash": null
+    },
+    "13408": {
+      "id": "13408",
+      "name": "Royal Spear",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Theocrat",
+      "splash": null
+    },
+    "13409": {
+      "id": "13409",
+      "name": "Dragonspine Spear",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Everfrost",
+      "splash": null
+    },
+    "13414": {
+      "id": "13414",
+      "name": "Kitain Cross Spear",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Bakufu",
+      "splash": null
+    },
+    "13415": {
+      "id": "13415",
+      "name": "\"The Catch\"",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Mori",
+      "splash": null
+    },
+    "13416": {
+      "id": "13416",
+      "name": "Wavebreaker's Fin",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Maria",
+      "splash": null
+    },
+    "13417": {
+      "id": "13417",
+      "name": "Moonpiercer",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Arakalari",
+      "splash": null
+    },
+    "13419": {
+      "id": "13419",
+      "name": "Missive Windspear",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Windvane",
+      "splash": null
+    },
+    "13424": {
+      "id": "13424",
+      "name": "Ballad of the Fjords",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Shanty",
+      "splash": null
+    },
+    "13425": {
+      "id": "13425",
+      "name": "Rightful Reward",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Vorpal",
+      "splash": null
+    },
+    "13426": {
+      "id": "13426",
+      "name": "Dialogues of the Desert Sages",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Caduceus",
+      "splash": null
+    },
+    "13427": {
+      "id": "13427",
+      "name": "Prospector's Drill",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Mechanic",
+      "splash": null
+    },
+    "13430": {
+      "id": "13430",
+      "name": "Mountain-Bracing Bolt",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Umpakati",
+      "splash": null
+    },
+    "13431": {
+      "id": "13431",
+      "name": "Footprint of the Rainbow",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Isikhulu",
+      "splash": null
+    },
+    "13432": {
+      "id": "13432",
+      "name": "Tamayuratei no Ohanashi",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Aoandon",
+      "splash": null
+    },
+    "13433": {
+      "id": "13433",
+      "name": "Prospector's Shovel",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Ilmarinen",
+      "splash": null
+    },
+    "13434": {
+      "id": "13434",
+      "name": "Sacrificer's Staff",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_Krivule",
+      "splash": null
+    },
+    "13435": {
+      "id": "13435",
+      "name": "Frostbreath",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_FaesCrystalle",
+      "splash": null
+    },
+    "13436": {
+      "id": "13436",
+      "name": "Song of the Vigil",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_GlintstonePolearm",
+      "splash": null
+    },
+    "13501": {
+      "id": "13501",
+      "name": "Staff of Homa",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Pole_Homa",
+      "splash": null
+    },
+    "13502": {
+      "id": "13502",
+      "name": "Skyward Spine",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Pole_Dvalin",
+      "splash": null
+    },
+    "13504": {
+      "id": "13504",
+      "name": "Vortex Vanquisher",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Pole_Kunwu",
+      "splash": null
+    },
+    "13505": {
+      "id": "13505",
+      "name": "Primordial Jade Winged-Spear",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Pole_Morax",
+      "splash": null
+    },
+    "13507": {
+      "id": "13507",
+      "name": "Calamity Queller",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Pole_Santika",
+      "splash": null
+    },
+    "13509": {
+      "id": "13509",
+      "name": "Engulfing Lightning",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Pole_Narukami",
+      "splash": null
+    },
+    "13511": {
+      "id": "13511",
+      "name": "Staff of the Scarlet Sands",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Pole_Deshret",
+      "splash": null
+    },
+    "13512": {
+      "id": "13512",
+      "name": "Crimson Moon's Semblance",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Pole_BloodMoon",
+      "splash": null
+    },
+    "13513": {
+      "id": "13513",
+      "name": "Lumidouce Elegy",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Pole_Muguet",
+      "splash": null
+    },
+    "13514": {
+      "id": "13514",
+      "name": "Symphonist of Scents",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Pole_Trident",
+      "splash": null
+    },
+    "13515": {
+      "id": "13515",
+      "name": "Fractured Halo",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Pole_Perdix",
+      "splash": null
+    },
+    "13516": {
+      "id": "13516",
+      "name": "Bloodsoaked Ruins",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Pole_TummaLyhty",
+      "splash": null
+    },
+    "13517": {
+      "id": "13517",
+      "name": "Disaster and Remorse",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Pole_Carbine",
+      "splash": null
+    },
+    "14301": {
+      "id": "14301",
+      "name": "Magic Guide",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Catalyst_Intro",
+      "splash": null
+    },
+    "14302": {
+      "id": "14302",
+      "name": "Thrilling Tales of Dragon Slayers",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Catalyst_Pulpfic",
+      "splash": null
+    },
+    "14303": {
+      "id": "14303",
+      "name": "Otherworldly Story",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Catalyst_Lightnov",
+      "splash": null
+    },
+    "14304": {
+      "id": "14304",
+      "name": "Emerald Orb",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Catalyst_Jade",
+      "splash": null
+    },
+    "14305": {
+      "id": "14305",
+      "name": "Twin Nephrite",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Catalyst_Phoney",
+      "splash": null
+    },
+    "14401": {
+      "id": "14401",
+      "name": "Favonius Codex",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Zephyrus",
+      "splash": null
+    },
+    "14402": {
+      "id": "14402",
+      "name": "The Widsith",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Troupe",
+      "splash": null
+    },
+    "14403": {
+      "id": "14403",
+      "name": "Sacrificial Fragments",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Fossil",
+      "splash": null
+    },
+    "14404": {
+      "id": "14404",
+      "name": "Royal Grimoire",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Theocrat",
+      "splash": null
+    },
+    "14405": {
+      "id": "14405",
+      "name": "Solar Pearl",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Resurrection",
+      "splash": null
+    },
+    "14406": {
+      "id": "14406",
+      "name": "Prototype Amber",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Proto",
+      "splash": null
+    },
+    "14407": {
+      "id": "14407",
+      "name": "Mappa Mare",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Exotic",
+      "splash": null
+    },
+    "14408": {
+      "id": "14408",
+      "name": "Blackcliff Agate",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Blackrock",
+      "splash": null
+    },
+    "14409": {
+      "id": "14409",
+      "name": "Eye of Perception",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Truelens",
+      "splash": null
+    },
+    "14410": {
+      "id": "14410",
+      "name": "Wine and Song",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Outlaw",
+      "splash": null
+    },
+    "14412": {
+      "id": "14412",
+      "name": "Frostbearer",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Everfrost",
+      "splash": null
+    },
+    "14413": {
+      "id": "14413",
+      "name": "Dodoco Tales",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Ludiharpastum",
+      "splash": null
+    },
+    "14414": {
+      "id": "14414",
+      "name": "Hakushin Ring",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Bakufu",
+      "splash": null
+    },
+    "14415": {
+      "id": "14415",
+      "name": "Oathsworn Eye",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Jyanome",
+      "splash": null
+    },
+    "14416": {
+      "id": "14416",
+      "name": "Wandering Evenstar",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Pleroma",
+      "splash": null
+    },
+    "14417": {
+      "id": "14417",
+      "name": "Fruit of Fulfillment",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Arakalari",
+      "splash": null
+    },
+    "14424": {
+      "id": "14424",
+      "name": "Sacrificial Jade",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Yue",
+      "splash": null
+    },
+    "14425": {
+      "id": "14425",
+      "name": "Flowing Purity",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Vorpal",
+      "splash": null
+    },
+    "14426": {
+      "id": "14426",
+      "name": "Ballad of the Boundless Blue",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_DandelionPoem",
+      "splash": null
+    },
+    "14427": {
+      "id": "14427",
+      "name": "Ash-Graven Drinking Horn",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_ConchSprayer",
+      "splash": null
+    },
+    "14430": {
+      "id": "14430",
+      "name": "Waveriding Whirl",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Umpakati",
+      "splash": null
+    },
+    "14431": {
+      "id": "14431",
+      "name": "Ring of Yaxche",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Isikhulu",
+      "splash": null
+    },
+    "14432": {
+      "id": "14432",
+      "name": "Etherlight Spindlelute",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_SeeliesLute",
+      "splash": null
+    },
+    "14433": {
+      "id": "14433",
+      "name": "Blackmarrow Lantern",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Ilmarinen",
+      "splash": null
+    },
+    "14434": {
+      "id": "14434",
+      "name": "Dawning Frost",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Ziedas",
+      "splash": null
+    },
+    "14435": {
+      "id": "14435",
+      "name": "Clash of Kings",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_SandMemoria",
+      "splash": null
+    },
+    "14436": {
+      "id": "14436",
+      "name": "Echoes of the Heart",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_GlintstoneCatalyst",
+      "splash": null
+    },
+    "14437": {
+      "id": "14437",
+      "name": "Winter's Heavy Heart",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_FrostScepter",
+      "splash": null
+    },
+    "14501": {
+      "id": "14501",
+      "name": "Skyward Atlas",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_Dvalin",
+      "splash": null
+    },
+    "14502": {
+      "id": "14502",
+      "name": "Lost Prayer to the Sacred Winds",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_Fourwinds",
+      "splash": null
+    },
+    "14504": {
+      "id": "14504",
+      "name": "Memory of Dust",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_Kunwu",
+      "splash": null
+    },
+    "14505": {
+      "id": "14505",
+      "name": "Jadefall's Splendor",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_Morax",
+      "splash": null
+    },
+    "14506": {
+      "id": "14506",
+      "name": "Everlasting Moonglow",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_Kaleido",
+      "splash": null
+    },
+    "14509": {
+      "id": "14509",
+      "name": "Kagura's Verity",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_Narukami",
+      "splash": null
+    },
+    "14511": {
+      "id": "14511",
+      "name": "A Thousand Floating Dreams",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_Ayus",
+      "splash": null
+    },
+    "14512": {
+      "id": "14512",
+      "name": "Tulaytullah's Remembrance",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_Alaya",
+      "splash": null
+    },
+    "14513": {
+      "id": "14513",
+      "name": "Cashflow Supervision",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_Wheatley",
+      "splash": null
+    },
+    "14514": {
+      "id": "14514",
+      "name": "Tome of the Eternal Flow",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_Iudex",
+      "splash": null
+    },
+    "14515": {
+      "id": "14515",
+      "name": "Crane's Echoing Call",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_MountainGale",
+      "splash": null
+    },
+    "14516": {
+      "id": "14516",
+      "name": "Surf's Up",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_MechaPufferfish",
+      "splash": null
+    },
+    "14517": {
+      "id": "14517",
+      "name": "Starcaller's Watch",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_Figurines",
+      "splash": null
+    },
+    "14518": {
+      "id": "14518",
+      "name": "Sunny Morning Sleep-In",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_SakuraFan",
+      "splash": null
+    },
+    "14519": {
+      "id": "14519",
+      "name": "Vivid Notions",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_VaresaTransformer",
+      "splash": null
+    },
+    "14520": {
+      "id": "14520",
+      "name": "Nightweaver's Looking Glass",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_MenulisRing",
+      "splash": null
+    },
+    "14521": {
+      "id": "14521",
+      "name": "Reliquary of Truth",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_Sistrum",
+      "splash": null
+    },
+    "14522": {
+      "id": "14522",
+      "name": "Nocturne's Curtain Call",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_Brisingamen",
+      "splash": null
+    },
+    "14523": {
+      "id": "14523",
+      "name": "Angelos' Heptades",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_FairyGarden",
+      "splash": null
+    },
+    "14524": {
+      "id": "14524",
+      "name": "Hymn of the Maelstrom",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_Bludnye",
+      "splash": null
+    },
+    "14525": {
+      "id": "14525",
+      "name": "Starsealed Edict",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_Chernaya",
+      "splash": null
+    },
+    "15301": {
+      "id": "15301",
+      "name": "Raven Bow",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Bow_Crowfeather",
+      "splash": null
+    },
+    "15302": {
+      "id": "15302",
+      "name": "Sharpshooter's Oath",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Bow_Arjuna",
+      "splash": null
+    },
+    "15303": {
+      "id": "15303",
+      "name": "Recurve Bow",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Bow_Curve",
+      "splash": null
+    },
+    "15304": {
+      "id": "15304",
+      "name": "Slingshot",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Bow_Sling",
+      "splash": null
+    },
+    "15305": {
+      "id": "15305",
+      "name": "Messenger",
+      "type": "Weapon",
+      "rarity": 3,
+      "icon": "UI_EquipIcon_Bow_Msg",
+      "splash": null
+    },
+    "15401": {
+      "id": "15401",
+      "name": "Favonius Warbow",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Zephyrus",
+      "splash": null
+    },
+    "15402": {
+      "id": "15402",
+      "name": "The Stringless",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Troupe",
+      "splash": null
+    },
+    "15403": {
+      "id": "15403",
+      "name": "Sacrificial Bow",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Fossil",
+      "splash": null
+    },
+    "15404": {
+      "id": "15404",
+      "name": "Royal Bow",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Theocrat",
+      "splash": null
+    },
+    "15405": {
+      "id": "15405",
+      "name": "Rust",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Recluse",
+      "splash": null
+    },
+    "15406": {
+      "id": "15406",
+      "name": "Prototype Crescent",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Proto",
+      "splash": null
+    },
+    "15407": {
+      "id": "15407",
+      "name": "Compound Bow",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Exotic",
+      "splash": null
+    },
+    "15408": {
+      "id": "15408",
+      "name": "Blackcliff Warbow",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Blackrock",
+      "splash": null
+    },
+    "15409": {
+      "id": "15409",
+      "name": "The Viridescent Hunt",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Viridescent",
+      "splash": null
+    },
+    "15410": {
+      "id": "15410",
+      "name": "Alley Hunter",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Outlaw",
+      "splash": null
+    },
+    "15411": {
+      "id": "15411",
+      "name": "Fading Twilight",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Fallensun",
+      "splash": null
+    },
+    "15412": {
+      "id": "15412",
+      "name": "Mitternachts Waltz",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Nachtblind",
+      "splash": null
+    },
+    "15413": {
+      "id": "15413",
+      "name": "Windblume Ode",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Fleurfair",
+      "splash": null
+    },
+    "15414": {
+      "id": "15414",
+      "name": "Hamayumi",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Bakufu",
+      "splash": null
+    },
+    "15415": {
+      "id": "15415",
+      "name": "Predator",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Predator",
+      "splash": null
+    },
+    "15416": {
+      "id": "15416",
+      "name": "Mouun's Moon",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Maria",
+      "splash": null
+    },
+    "15417": {
+      "id": "15417",
+      "name": "King's Squire",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Arakalari",
+      "splash": null
+    },
+    "15418": {
+      "id": "15418",
+      "name": "End of the Line",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Fin",
+      "splash": null
+    },
+    "15419": {
+      "id": "15419",
+      "name": "Ibis Piercer",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Ibis",
+      "splash": null
+    },
+    "15424": {
+      "id": "15424",
+      "name": "Scion of the Blazing Sun",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Gurabad",
+      "splash": null
+    },
+    "15425": {
+      "id": "15425",
+      "name": "Song of Stillness",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Vorpal",
+      "splash": null
+    },
+    "15426": {
+      "id": "15426",
+      "name": "Cloudforged",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Ultimatum",
+      "splash": null
+    },
+    "15427": {
+      "id": "15427",
+      "name": "Range Gauge",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Mechanic",
+      "splash": null
+    },
+    "15430": {
+      "id": "15430",
+      "name": "Flower-Wreathed Feathers",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Umpakati",
+      "splash": null
+    },
+    "15431": {
+      "id": "15431",
+      "name": "Chain Breaker",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Isikhulu",
+      "splash": null
+    },
+    "15432": {
+      "id": "15432",
+      "name": "Sequence of Solitude",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Stinger",
+      "splash": null
+    },
+    "15433": {
+      "id": "15433",
+      "name": "Snare Hook",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Ilmarinen",
+      "splash": null
+    },
+    "15434": {
+      "id": "15434",
+      "name": "Rainbow Serpent's Rain Bow",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_ElegguaBow",
+      "splash": null
+    },
+    "15435": {
+      "id": "15435",
+      "name": "Jade Vista",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_ShatteredMirror",
+      "splash": null
+    },
+    "15436": {
+      "id": "15436",
+      "name": "Covenant of Frost and Snow",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_GlintstoneBow",
+      "splash": null
+    },
+    "15437": {
+      "id": "15437",
+      "name": "Breezeborne Refrain",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_Windtalker",
+      "splash": null
+    },
+    "15501": {
+      "id": "15501",
+      "name": "Skyward Harp",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Bow_Dvalin",
+      "splash": null
+    },
+    "15502": {
+      "id": "15502",
+      "name": "Amos' Bow",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Bow_Amos",
+      "splash": null
+    },
+    "15503": {
+      "id": "15503",
+      "name": "Elegy for the End",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Bow_Widsith",
+      "splash": null
+    },
+    "15507": {
+      "id": "15507",
+      "name": "Polar Star",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Bow_Worldbane",
+      "splash": null
+    },
+    "15508": {
+      "id": "15508",
+      "name": "Aqua Simulacra",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Bow_Kirin",
+      "splash": null
+    },
+    "15509": {
+      "id": "15509",
+      "name": "Thundering Pulse",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Bow_Narukami",
+      "splash": null
+    },
+    "15511": {
+      "id": "15511",
+      "name": "Hunter's Path",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Bow_Ayus",
+      "splash": null
+    },
+    "15512": {
+      "id": "15512",
+      "name": "The First Great Magic",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Bow_Pledge",
+      "splash": null
+    },
+    "15513": {
+      "id": "15513",
+      "name": "Silvershower Heartstrings",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Bow_Arcdange",
+      "splash": null
+    },
+    "15514": {
+      "id": "15514",
+      "name": "Astral Vulture's Crimson Plumage",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Bow_Qoyllorsnova",
+      "splash": null
+    },
+    "15515": {
+      "id": "15515",
+      "name": "The Daybreak Chronicles",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Bow_Arianna",
+      "splash": null
+    },
+    "15516": {
+      "id": "15516",
+      "name": "Golden Frostbound Oath",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Bow_Alkonost",
+      "splash": null
+    },
+    "310001": {
+      "id": "310001",
+      "name": "Serpent Devourer",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_MorphVinces_Wind",
+      "splash": null
+    },
+    "310002": {
+      "id": "310002",
+      "name": "Serpent Devourer - Sublimation",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_MorphVinces_Great_Wind",
+      "splash": null
+    },
+    "310003": {
+      "id": "310003",
+      "name": "Golden Bough of Nemorensis",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_MorphNemorensis_Wind",
+      "splash": null
+    },
+    "310004": {
+      "id": "310004",
+      "name": "Golden Bough of Nemorensis - Sublimation",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Sword_MorphNemorensis_Great_Wind",
+      "splash": null
+    },
+    "320001": {
+      "id": "320001",
+      "name": "Ardent Storm",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_MorphGravitas_Wind",
+      "splash": null
+    },
+    "320002": {
+      "id": "320002",
+      "name": "Ardent Storm - Sublimation",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Claymore_MorphGravitas_Great_Wind",
+      "splash": null
+    },
+    "320003": {
+      "id": "320003",
+      "name": "Silver Radiance of Gradlon",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_MorphGradlon_Wind",
+      "splash": null
+    },
+    "320004": {
+      "id": "320004",
+      "name": "Silver Radiance of Gradlon - Sublimation",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Claymore_MorphGradlon_Great_Wind",
+      "splash": null
+    },
+    "330001": {
+      "id": "330001",
+      "name": "Shattered Moon",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_MorphSpinifer_Wind",
+      "splash": null
+    },
+    "330002": {
+      "id": "330002",
+      "name": "Shattered Moon - Sublimation",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Pole_MorphSpinifer_Great_Wind",
+      "splash": null
+    },
+    "330003": {
+      "id": "330003",
+      "name": "Starlight of Fylkir",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Pole_MorphFylkir_Wind",
+      "splash": null
+    },
+    "330004": {
+      "id": "330004",
+      "name": "Starlight of Fylkir - Sublimation",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Pole_MorphFylkir_Great_Wind",
+      "splash": null
+    },
+    "340001": {
+      "id": "340001",
+      "name": "Hallowed Fetters",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_MorphIlia_Wind",
+      "splash": null
+    },
+    "340002": {
+      "id": "340002",
+      "name": "Hallowed Fetters - Sublimation",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_MorphIlia_Great_Wind",
+      "splash": null
+    },
+    "340003": {
+      "id": "340003",
+      "name": "Dawnstar of Shahar",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_MorphShahar_Wind",
+      "splash": null
+    },
+    "340004": {
+      "id": "340004",
+      "name": "Dawnstar of Shahar - Sublimation",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Catalyst_MorphShahar_Great_Wind",
+      "splash": null
+    },
+    "350001": {
+      "id": "350001",
+      "name": "Starpiercer",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_MorphChrod_Wind",
+      "splash": null
+    },
+    "350002": {
+      "id": "350002",
+      "name": "Starpiercer - Sublimation",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Bow_MorphChrod_Great_Wind",
+      "splash": null
+    },
+    "350003": {
+      "id": "350003",
+      "name": "Yayu",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Bow_MorphYayu_Wind",
+      "splash": null
+    },
+    "350004": {
+      "id": "350004",
+      "name": "Yayu - Sublimation",
+      "type": "Weapon",
+      "rarity": 5,
+      "icon": "UI_EquipIcon_Bow_MorphYayu_Great_Wind",
+      "splash": null
+    },
+    "380001": {
+      "id": "380001",
+      "name": "Phantasmal Gift: Star Omen",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Catalyst_Kristall",
+      "splash": null
+    },
+    "380002": {
+      "id": "380002",
+      "name": "Super Awesome Magic Key",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_LoliFriend",
+      "splash": null
+    },
+    "380003": {
+      "id": "380003",
+      "name": "A Touch of Frost in Scorching Summer!",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_Icecream",
+      "splash": null
+    },
+    "390001": {
+      "id": "390001",
+      "name": "Unbreakable: Durandarte",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Claymore_VarkaTunkeldegen",
+      "splash": null
+    },
+    "390002": {
+      "id": "390002",
+      "name": "Exaiphanes Blade",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_WeaponQuestSnezhnaya01",
+      "splash": null
+    },
+    "390003": {
+      "id": "390003",
+      "name": "Exaiphanes Blade",
+      "type": "Weapon",
+      "rarity": 4,
+      "icon": "UI_EquipIcon_Sword_WeaponQuestSnezhnaya02",
+      "splash": null
+    },
+    "10000002": {
+      "id": "10000002",
+      "name": "Kamisato Ayaka",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Ayaka",
+      "splash": "UI_Gacha_AvatarImg_Ayaka"
+    },
+    "10000003": {
+      "id": "10000003",
+      "name": "Jean",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Qin",
+      "splash": "UI_Gacha_AvatarImg_Qin"
+    },
+    "10000006": {
+      "id": "10000006",
+      "name": "Lisa",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Lisa",
+      "splash": "UI_Gacha_AvatarImg_Lisa"
+    },
+    "10000014": {
+      "id": "10000014",
+      "name": "Barbara",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Barbara",
+      "splash": "UI_Gacha_AvatarImg_Barbara"
+    },
+    "10000015": {
+      "id": "10000015",
+      "name": "Kaeya",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Kaeya",
+      "splash": "UI_Gacha_AvatarImg_Kaeya"
+    },
+    "10000016": {
+      "id": "10000016",
+      "name": "Diluc",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Diluc",
+      "splash": "UI_Gacha_AvatarImg_Diluc"
+    },
+    "10000020": {
+      "id": "10000020",
+      "name": "Razor",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Razor",
+      "splash": "UI_Gacha_AvatarImg_Razor"
+    },
+    "10000021": {
+      "id": "10000021",
+      "name": "Amber",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Ambor",
+      "splash": "UI_Gacha_AvatarImg_Ambor"
+    },
+    "10000022": {
+      "id": "10000022",
+      "name": "Venti",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Venti",
+      "splash": "UI_Gacha_AvatarImg_Venti"
+    },
+    "10000023": {
+      "id": "10000023",
+      "name": "Xiangling",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Xiangling",
+      "splash": "UI_Gacha_AvatarImg_Xiangling"
+    },
+    "10000024": {
+      "id": "10000024",
+      "name": "Beidou",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Beidou",
+      "splash": "UI_Gacha_AvatarImg_Beidou"
+    },
+    "10000025": {
+      "id": "10000025",
+      "name": "Xingqiu",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Xingqiu",
+      "splash": "UI_Gacha_AvatarImg_Xingqiu"
+    },
+    "10000026": {
+      "id": "10000026",
+      "name": "Xiao",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Xiao",
+      "splash": "UI_Gacha_AvatarImg_Xiao"
+    },
+    "10000027": {
+      "id": "10000027",
+      "name": "Ningguang",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Ningguang",
+      "splash": "UI_Gacha_AvatarImg_Ningguang"
+    },
+    "10000029": {
+      "id": "10000029",
+      "name": "Klee",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Klee",
+      "splash": "UI_Gacha_AvatarImg_Klee"
+    },
+    "10000030": {
+      "id": "10000030",
+      "name": "Zhongli",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Zhongli",
+      "splash": "UI_Gacha_AvatarImg_Zhongli"
+    },
+    "10000031": {
+      "id": "10000031",
+      "name": "Fischl",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Fischl",
+      "splash": "UI_Gacha_AvatarImg_Fischl"
+    },
+    "10000032": {
+      "id": "10000032",
+      "name": "Bennett",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Bennett",
+      "splash": "UI_Gacha_AvatarImg_Bennett"
+    },
+    "10000033": {
+      "id": "10000033",
+      "name": "Tartaglia",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Tartaglia",
+      "splash": "UI_Gacha_AvatarImg_Tartaglia"
+    },
+    "10000034": {
+      "id": "10000034",
+      "name": "Noelle",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Noel",
+      "splash": "UI_Gacha_AvatarImg_Noel"
+    },
+    "10000035": {
+      "id": "10000035",
+      "name": "Qiqi",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Qiqi",
+      "splash": "UI_Gacha_AvatarImg_Qiqi"
+    },
+    "10000036": {
+      "id": "10000036",
+      "name": "Chongyun",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Chongyun",
+      "splash": "UI_Gacha_AvatarImg_Chongyun"
+    },
+    "10000037": {
+      "id": "10000037",
+      "name": "Ganyu",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Ganyu",
+      "splash": "UI_Gacha_AvatarImg_Ganyu"
+    },
+    "10000038": {
+      "id": "10000038",
+      "name": "Albedo",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Albedo",
+      "splash": "UI_Gacha_AvatarImg_Albedo"
+    },
+    "10000039": {
+      "id": "10000039",
+      "name": "Diona",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Diona",
+      "splash": "UI_Gacha_AvatarImg_Diona"
+    },
+    "10000041": {
+      "id": "10000041",
+      "name": "Mona",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Mona",
+      "splash": "UI_Gacha_AvatarImg_Mona"
+    },
+    "10000042": {
+      "id": "10000042",
+      "name": "Keqing",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Keqing",
+      "splash": "UI_Gacha_AvatarImg_Keqing"
+    },
+    "10000043": {
+      "id": "10000043",
+      "name": "Sucrose",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Sucrose",
+      "splash": "UI_Gacha_AvatarImg_Sucrose"
+    },
+    "10000044": {
+      "id": "10000044",
+      "name": "Xinyan",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Xinyan",
+      "splash": "UI_Gacha_AvatarImg_Xinyan"
+    },
+    "10000045": {
+      "id": "10000045",
+      "name": "Rosaria",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Rosaria",
+      "splash": "UI_Gacha_AvatarImg_Rosaria"
+    },
+    "10000046": {
+      "id": "10000046",
+      "name": "Hu Tao",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Hutao",
+      "splash": "UI_Gacha_AvatarImg_Hutao"
+    },
+    "10000047": {
+      "id": "10000047",
+      "name": "Kaedehara Kazuha",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Kazuha",
+      "splash": "UI_Gacha_AvatarImg_Kazuha"
+    },
+    "10000048": {
+      "id": "10000048",
+      "name": "Yanfei",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Feiyan",
+      "splash": "UI_Gacha_AvatarImg_Feiyan"
+    },
+    "10000049": {
+      "id": "10000049",
+      "name": "Yoimiya",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Yoimiya",
+      "splash": "UI_Gacha_AvatarImg_Yoimiya"
+    },
+    "10000050": {
+      "id": "10000050",
+      "name": "Thoma",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Tohma",
+      "splash": "UI_Gacha_AvatarImg_Tohma"
+    },
+    "10000051": {
+      "id": "10000051",
+      "name": "Eula",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Eula",
+      "splash": "UI_Gacha_AvatarImg_Eula"
+    },
+    "10000052": {
+      "id": "10000052",
+      "name": "Raiden Shogun",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Shougun",
+      "splash": "UI_Gacha_AvatarImg_Shougun"
+    },
+    "10000053": {
+      "id": "10000053",
+      "name": "Sayu",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Sayu",
+      "splash": "UI_Gacha_AvatarImg_Sayu"
+    },
+    "10000054": {
+      "id": "10000054",
+      "name": "Sangonomiya Kokomi",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Kokomi",
+      "splash": "UI_Gacha_AvatarImg_Kokomi"
+    },
+    "10000055": {
+      "id": "10000055",
+      "name": "Gorou",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Gorou",
+      "splash": "UI_Gacha_AvatarImg_Gorou"
+    },
+    "10000056": {
+      "id": "10000056",
+      "name": "Kujou Sara",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Sara",
+      "splash": "UI_Gacha_AvatarImg_Sara"
+    },
+    "10000057": {
+      "id": "10000057",
+      "name": "Arataki Itto",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Itto",
+      "splash": "UI_Gacha_AvatarImg_Itto"
+    },
+    "10000058": {
+      "id": "10000058",
+      "name": "Yae Miko",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Yae",
+      "splash": "UI_Gacha_AvatarImg_Yae"
+    },
+    "10000059": {
+      "id": "10000059",
+      "name": "Shikanoin Heizou",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Heizo",
+      "splash": "UI_Gacha_AvatarImg_Heizo"
+    },
+    "10000060": {
+      "id": "10000060",
+      "name": "Yelan",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Yelan",
+      "splash": "UI_Gacha_AvatarImg_Yelan"
+    },
+    "10000061": {
+      "id": "10000061",
+      "name": "Kirara",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Momoka",
+      "splash": "UI_Gacha_AvatarImg_Momoka"
+    },
+    "10000062": {
+      "id": "10000062",
+      "name": "Aloy",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Aloy",
+      "splash": "UI_Gacha_AvatarImg_Aloy"
+    },
+    "10000063": {
+      "id": "10000063",
+      "name": "Shenhe",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Shenhe",
+      "splash": "UI_Gacha_AvatarImg_Shenhe"
+    },
+    "10000064": {
+      "id": "10000064",
+      "name": "Yun Jin",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Yunjin",
+      "splash": "UI_Gacha_AvatarImg_Yunjin"
+    },
+    "10000065": {
+      "id": "10000065",
+      "name": "Kuki Shinobu",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Shinobu",
+      "splash": "UI_Gacha_AvatarImg_Shinobu"
+    },
+    "10000066": {
+      "id": "10000066",
+      "name": "Kamisato Ayato",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Ayato",
+      "splash": "UI_Gacha_AvatarImg_Ayato"
+    },
+    "10000067": {
+      "id": "10000067",
+      "name": "Collei",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Collei",
+      "splash": "UI_Gacha_AvatarImg_Collei"
+    },
+    "10000068": {
+      "id": "10000068",
+      "name": "Dori",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Dori",
+      "splash": "UI_Gacha_AvatarImg_Dori"
+    },
+    "10000069": {
+      "id": "10000069",
+      "name": "Tighnari",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Tighnari",
+      "splash": "UI_Gacha_AvatarImg_Tighnari"
+    },
+    "10000070": {
+      "id": "10000070",
+      "name": "Nilou",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Nilou",
+      "splash": "UI_Gacha_AvatarImg_Nilou"
+    },
+    "10000071": {
+      "id": "10000071",
+      "name": "Cyno",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Cyno",
+      "splash": "UI_Gacha_AvatarImg_Cyno"
+    },
+    "10000072": {
+      "id": "10000072",
+      "name": "Candace",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Candace",
+      "splash": "UI_Gacha_AvatarImg_Candace"
+    },
+    "10000073": {
+      "id": "10000073",
+      "name": "Nahida",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Nahida",
+      "splash": "UI_Gacha_AvatarImg_Nahida"
+    },
+    "10000074": {
+      "id": "10000074",
+      "name": "Layla",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Layla",
+      "splash": "UI_Gacha_AvatarImg_Layla"
+    },
+    "10000075": {
+      "id": "10000075",
+      "name": "Wanderer",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Wanderer",
+      "splash": "UI_Gacha_AvatarImg_Wanderer"
+    },
+    "10000076": {
+      "id": "10000076",
+      "name": "Faruzan",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Faruzan",
+      "splash": "UI_Gacha_AvatarImg_Faruzan"
+    },
+    "10000077": {
+      "id": "10000077",
+      "name": "Yaoyao",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Yaoyao",
+      "splash": "UI_Gacha_AvatarImg_Yaoyao"
+    },
+    "10000078": {
+      "id": "10000078",
+      "name": "Alhaitham",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Alhatham",
+      "splash": "UI_Gacha_AvatarImg_Alhatham"
+    },
+    "10000079": {
+      "id": "10000079",
+      "name": "Dehya",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Dehya",
+      "splash": "UI_Gacha_AvatarImg_Dehya"
+    },
+    "10000080": {
+      "id": "10000080",
+      "name": "Mika",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Mika",
+      "splash": "UI_Gacha_AvatarImg_Mika"
+    },
+    "10000081": {
+      "id": "10000081",
+      "name": "Kaveh",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Kaveh",
+      "splash": "UI_Gacha_AvatarImg_Kaveh"
+    },
+    "10000082": {
+      "id": "10000082",
+      "name": "Baizhu",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Baizhuer",
+      "splash": "UI_Gacha_AvatarImg_Baizhuer"
+    },
+    "10000083": {
+      "id": "10000083",
+      "name": "Lynette",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Linette",
+      "splash": "UI_Gacha_AvatarImg_Linette"
+    },
+    "10000084": {
+      "id": "10000084",
+      "name": "Lyney",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Liney",
+      "splash": "UI_Gacha_AvatarImg_Liney"
+    },
+    "10000085": {
+      "id": "10000085",
+      "name": "Freminet",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Freminet",
+      "splash": "UI_Gacha_AvatarImg_Freminet"
+    },
+    "10000086": {
+      "id": "10000086",
+      "name": "Wriothesley",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Wriothesley",
+      "splash": "UI_Gacha_AvatarImg_Wriothesley"
+    },
+    "10000087": {
+      "id": "10000087",
+      "name": "Neuvillette",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Neuvillette",
+      "splash": "UI_Gacha_AvatarImg_Neuvillette"
+    },
+    "10000088": {
+      "id": "10000088",
+      "name": "Charlotte",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Charlotte",
+      "splash": "UI_Gacha_AvatarImg_Charlotte"
+    },
+    "10000089": {
+      "id": "10000089",
+      "name": "Furina",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Furina",
+      "splash": "UI_Gacha_AvatarImg_Furina"
+    },
+    "10000090": {
+      "id": "10000090",
+      "name": "Chevreuse",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Chevreuse",
+      "splash": "UI_Gacha_AvatarImg_Chevreuse"
+    },
+    "10000091": {
+      "id": "10000091",
+      "name": "Navia",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Navia",
+      "splash": "UI_Gacha_AvatarImg_Navia"
+    },
+    "10000092": {
+      "id": "10000092",
+      "name": "Gaming",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Gaming",
+      "splash": "UI_Gacha_AvatarImg_Gaming"
+    },
+    "10000093": {
+      "id": "10000093",
+      "name": "Xianyun",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Liuyun",
+      "splash": "UI_Gacha_AvatarImg_Liuyun"
+    },
+    "10000094": {
+      "id": "10000094",
+      "name": "Chiori",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Chiori",
+      "splash": "UI_Gacha_AvatarImg_Chiori"
+    },
+    "10000095": {
+      "id": "10000095",
+      "name": "Sigewinne",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Sigewinne",
+      "splash": "UI_Gacha_AvatarImg_Sigewinne"
+    },
+    "10000096": {
+      "id": "10000096",
+      "name": "Arlecchino",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Arlecchino",
+      "splash": "UI_Gacha_AvatarImg_Arlecchino"
+    },
+    "10000097": {
+      "id": "10000097",
+      "name": "Sethos",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Sethos",
+      "splash": "UI_Gacha_AvatarImg_Sethos"
+    },
+    "10000098": {
+      "id": "10000098",
+      "name": "Clorinde",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Clorinde",
+      "splash": "UI_Gacha_AvatarImg_Clorinde"
+    },
+    "10000099": {
+      "id": "10000099",
+      "name": "Emilie",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Emilie",
+      "splash": "UI_Gacha_AvatarImg_Emilie"
+    },
+    "10000100": {
+      "id": "10000100",
+      "name": "Kachina",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Kachina",
+      "splash": "UI_Gacha_AvatarImg_Kachina"
+    },
+    "10000101": {
+      "id": "10000101",
+      "name": "Kinich",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Kinich",
+      "splash": "UI_Gacha_AvatarImg_Kinich"
+    },
+    "10000102": {
+      "id": "10000102",
+      "name": "Mualani",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Mualani",
+      "splash": "UI_Gacha_AvatarImg_Mualani"
+    },
+    "10000103": {
+      "id": "10000103",
+      "name": "Xilonen",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Xilonen",
+      "splash": "UI_Gacha_AvatarImg_Xilonen"
+    },
+    "10000104": {
+      "id": "10000104",
+      "name": "Chasca",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Chasca",
+      "splash": "UI_Gacha_AvatarImg_Chasca"
+    },
+    "10000105": {
+      "id": "10000105",
+      "name": "Ororon",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Olorun",
+      "splash": "UI_Gacha_AvatarImg_Olorun"
+    },
+    "10000106": {
+      "id": "10000106",
+      "name": "Mavuika",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Mavuika",
+      "splash": "UI_Gacha_AvatarImg_Mavuika"
+    },
+    "10000107": {
+      "id": "10000107",
+      "name": "Citlali",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Citlali",
+      "splash": "UI_Gacha_AvatarImg_Citlali"
+    },
+    "10000108": {
+      "id": "10000108",
+      "name": "Lan Yan",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Lanyan",
+      "splash": "UI_Gacha_AvatarImg_Lanyan"
+    },
+    "10000109": {
+      "id": "10000109",
+      "name": "Yumemizuki Mizuki",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Mizuki",
+      "splash": "UI_Gacha_AvatarImg_Mizuki"
+    },
+    "10000110": {
+      "id": "10000110",
+      "name": "Iansan",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Iansan",
+      "splash": "UI_Gacha_AvatarImg_Iansan"
+    },
+    "10000111": {
+      "id": "10000111",
+      "name": "Varesa",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Varesa",
+      "splash": "UI_Gacha_AvatarImg_Varesa"
+    },
+    "10000112": {
+      "id": "10000112",
+      "name": "Escoffier",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Escoffier",
+      "splash": "UI_Gacha_AvatarImg_Escoffier"
+    },
+    "10000113": {
+      "id": "10000113",
+      "name": "Ifa",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Ifa",
+      "splash": "UI_Gacha_AvatarImg_Ifa"
+    },
+    "10000114": {
+      "id": "10000114",
+      "name": "Skirk",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_SkirkNew",
+      "splash": "UI_Gacha_AvatarImg_SkirkNew"
+    },
+    "10000115": {
+      "id": "10000115",
+      "name": "Dahlia",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Dahlia",
+      "splash": "UI_Gacha_AvatarImg_Dahlia"
+    },
+    "10000116": {
+      "id": "10000116",
+      "name": "Ineffa",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Ineffa",
+      "splash": "UI_Gacha_AvatarImg_Ineffa"
+    },
+    "10000117": {
+      "id": "10000117",
+      "name": "Manekin",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_MannequinBoy",
+      "splash": "UI_Gacha_AvatarImg_MannequinBoy"
+    },
+    "10000118": {
+      "id": "10000118",
+      "name": "Manekina",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_MannequinGirl",
+      "splash": "UI_Gacha_AvatarImg_MannequinGirl"
+    },
+    "10000119": {
+      "id": "10000119",
+      "name": "Lauma",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Lauma",
+      "splash": "UI_Gacha_AvatarImg_Lauma"
+    },
+    "10000120": {
+      "id": "10000120",
+      "name": "Flins",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Flins",
+      "splash": "UI_Gacha_AvatarImg_Flins"
+    },
+    "10000121": {
+      "id": "10000121",
+      "name": "Aino",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Aino",
+      "splash": "UI_Gacha_AvatarImg_Aino"
+    },
+    "10000122": {
+      "id": "10000122",
+      "name": "Nefer",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Nefer",
+      "splash": "UI_Gacha_AvatarImg_Nefer"
+    },
+    "10000123": {
+      "id": "10000123",
+      "name": "Durin",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Durin",
+      "splash": "UI_Gacha_AvatarImg_Durin"
+    },
+    "10000124": {
+      "id": "10000124",
+      "name": "Jahoda",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Jahoda",
+      "splash": "UI_Gacha_AvatarImg_Jahoda"
+    },
+    "10000125": {
+      "id": "10000125",
+      "name": "Columbina",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Columbina",
+      "splash": "UI_Gacha_AvatarImg_Columbina"
+    },
+    "10000126": {
+      "id": "10000126",
+      "name": "Zibai",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Zibai",
+      "splash": "UI_Gacha_AvatarImg_Zibai"
+    },
+    "10000127": {
+      "id": "10000127",
+      "name": "Illuga",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Illuga",
+      "splash": "UI_Gacha_AvatarImg_Illuga"
+    },
+    "10000128": {
+      "id": "10000128",
+      "name": "Varka",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Varka",
+      "splash": "UI_Gacha_AvatarImg_Varka"
+    },
+    "10000129": {
+      "id": "10000129",
+      "name": "Lohen",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Lohen",
+      "splash": "UI_Gacha_AvatarImg_Lohen"
+    },
+    "10000130": {
+      "id": "10000130",
+      "name": "Linnea",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Linnea",
+      "splash": "UI_Gacha_AvatarImg_Linnea"
+    },
+    "10000131": {
+      "id": "10000131",
+      "name": "Nicole",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Nicole",
+      "splash": "UI_Gacha_AvatarImg_Nicole"
+    },
+    "10000132": {
+      "id": "10000132",
+      "name": "Prune",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Prune",
+      "splash": "UI_Gacha_AvatarImg_Prune"
+    },
+    "10000133": {
+      "id": "10000133",
+      "name": "Sandrone",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_MarionetteNew",
+      "splash": "UI_Gacha_AvatarImg_MarionetteNew"
+    },
+    "10000136": {
+      "id": "10000136",
+      "name": "Mitya",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Mitya",
+      "splash": "UI_Gacha_AvatarImg_Mitya"
+    },
+    "10000137": {
+      "id": "10000137",
+      "name": "Valeriy",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Valeriy",
+      "splash": "UI_Gacha_AvatarImg_Valeriy"
+    },
+    "10000140": {
+      "id": "10000140",
+      "name": "Vodyanitsa",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Vodyanitsa",
+      "splash": "UI_Gacha_AvatarImg_Vodyanitsa"
+    },
+    "10000143": {
+      "id": "10000143",
+      "name": "Vesna",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Vesna",
+      "splash": "UI_Gacha_AvatarImg_Vesna"
+    },
+    "10000148": {
+      "id": "10000148",
+      "name": "Alyosha",
+      "type": "Character",
+      "rarity": 4,
+      "icon": "UI_AvatarIcon_Alyosha",
+      "splash": "UI_Gacha_AvatarImg_Alyosha"
+    },
+    "10000150": {
+      "id": "10000150",
+      "name": "Odette",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_Odette",
+      "splash": "UI_Gacha_AvatarImg_Odette"
+    },
+    "10000005-pyro": {
+      "id": "10000005-pyro",
+      "name": "Traveler",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_PlayerBoy",
+      "splash": "UI_Gacha_AvatarImg_PlayerBoy"
+    },
+    "10000005-hydro": {
+      "id": "10000005-hydro",
+      "name": "Traveler",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_PlayerBoy",
+      "splash": "UI_Gacha_AvatarImg_PlayerBoy"
+    },
+    "10000005-anemo": {
+      "id": "10000005-anemo",
+      "name": "Traveler",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_PlayerBoy",
+      "splash": "UI_Gacha_AvatarImg_PlayerBoy"
+    },
+    "10000005-cryo": {
+      "id": "10000005-cryo",
+      "name": "Traveler",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_PlayerBoy",
+      "splash": "UI_Gacha_AvatarImg_PlayerBoy"
+    },
+    "10000005-geo": {
+      "id": "10000005-geo",
+      "name": "Traveler",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_PlayerBoy",
+      "splash": "UI_Gacha_AvatarImg_PlayerBoy"
+    },
+    "10000005-electro": {
+      "id": "10000005-electro",
+      "name": "Traveler",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_PlayerBoy",
+      "splash": "UI_Gacha_AvatarImg_PlayerBoy"
+    },
+    "10000005-dendro": {
+      "id": "10000005-dendro",
+      "name": "Traveler",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_PlayerBoy",
+      "splash": "UI_Gacha_AvatarImg_PlayerBoy"
+    },
+    "10000007-pyro": {
+      "id": "10000007-pyro",
+      "name": "Traveler",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_PlayerGirl",
+      "splash": "UI_Gacha_AvatarImg_PlayerGirl"
+    },
+    "10000007-hydro": {
+      "id": "10000007-hydro",
+      "name": "Traveler",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_PlayerGirl",
+      "splash": "UI_Gacha_AvatarImg_PlayerGirl"
+    },
+    "10000007-anemo": {
+      "id": "10000007-anemo",
+      "name": "Traveler",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_PlayerGirl",
+      "splash": "UI_Gacha_AvatarImg_PlayerGirl"
+    },
+    "10000007-cryo": {
+      "id": "10000007-cryo",
+      "name": "Traveler",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_PlayerGirl",
+      "splash": "UI_Gacha_AvatarImg_PlayerGirl"
+    },
+    "10000007-geo": {
+      "id": "10000007-geo",
+      "name": "Traveler",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_PlayerGirl",
+      "splash": "UI_Gacha_AvatarImg_PlayerGirl"
+    },
+    "10000007-electro": {
+      "id": "10000007-electro",
+      "name": "Traveler",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_PlayerGirl",
+      "splash": "UI_Gacha_AvatarImg_PlayerGirl"
+    },
+    "10000007-dendro": {
+      "id": "10000007-dendro",
+      "name": "Traveler",
+      "type": "Character",
+      "rarity": 5,
+      "icon": "UI_AvatarIcon_PlayerGirl",
+      "splash": "UI_Gacha_AvatarImg_PlayerGirl"
+    }
+  }
+}

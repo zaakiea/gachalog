@@ -1,0 +1,793 @@
+{
+  "generatedAt": "2026-12-05T10:17:59.795Z",
+  "source": "https://www.prydwen.gg/genshin-impact/characters",
+  "cdn": "https://cdn.prydwen.gg",
+  "characters": [
+    {
+      "name": "Aino",
+      "slug": "aino",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/aino_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/aino_icon.webp"
+    },
+    {
+      "name": "Albedo",
+      "slug": "albedo",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/albedo_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/albedo_icon.webp"
+    },
+    {
+      "name": "Alhaitham",
+      "slug": "alhaitham",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/alhaitham_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/alhaitham_icon.webp"
+    },
+    {
+      "name": "Aloy",
+      "slug": "aloy",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/aloy_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/aloy_icon.webp"
+    },
+    {
+      "name": "Alyosha",
+      "slug": "alyosha",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/alyosha_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/alyosha_icon.webp"
+    },
+    {
+      "name": "Amber",
+      "slug": "amber",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/amber_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/amber_icon.webp"
+    },
+    {
+      "name": "Anastasya",
+      "slug": "anastasya",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/anastasya_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/anastasya_icon.webp"
+    },
+    {
+      "name": "Arataki Itto",
+      "slug": "arataki-itto",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/arataki-itto_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/arataki-itto_icon.webp"
+    },
+    {
+      "name": "Arlecchino",
+      "slug": "arlecchino",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/arlecchino_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/arlecchino_icon.webp"
+    },
+    {
+      "name": "Baizhu",
+      "slug": "baizhu",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/baizhu_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/baizhu_icon.webp"
+    },
+    {
+      "name": "Barbara",
+      "slug": "barbara",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/barbara_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/barbara_icon.webp"
+    },
+    {
+      "name": "Beidou",
+      "slug": "beidou",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/beidou_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/beidou_icon.webp"
+    },
+    {
+      "name": "Bennett",
+      "slug": "bennett",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/bennett_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/bennett_icon.webp"
+    },
+    {
+      "name": "Candace",
+      "slug": "candace",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/candace_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/candace_icon.webp"
+    },
+    {
+      "name": "Charlotte",
+      "slug": "charlotte",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/charlotte_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/charlotte_icon.webp"
+    },
+    {
+      "name": "Chasca",
+      "slug": "chasca",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/chasca_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/chasca_icon.webp"
+    },
+    {
+      "name": "Chevreuse",
+      "slug": "chevreuse",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/chevreuse_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/chevreuse_icon.webp"
+    },
+    {
+      "name": "Chiori",
+      "slug": "chiori",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/chiori_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/chiori_icon.webp"
+    },
+    {
+      "name": "Chongyun",
+      "slug": "chongyun",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/chongyun_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/chongyun_icon.webp"
+    },
+    {
+      "name": "Citlali",
+      "slug": "citlali",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/citlali_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/citlali_icon.webp"
+    },
+    {
+      "name": "Clorinde",
+      "slug": "clorinde",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/clorinde_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/clorinde_icon.webp"
+    },
+    {
+      "name": "Collei",
+      "slug": "collei",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/collei_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/collei_icon.webp"
+    },
+    {
+      "name": "Columbina",
+      "slug": "columbina",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/columbina_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/columbina_icon.webp"
+    },
+    {
+      "name": "Cyno",
+      "slug": "cyno",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/cyno_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/cyno_icon.webp"
+    },
+    {
+      "name": "Dahlia",
+      "slug": "dahlia",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/dahlia_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/dahlia_icon.webp"
+    },
+    {
+      "name": "Danica",
+      "slug": "danica",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/danica_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/danica_icon.webp"
+    },
+    {
+      "name": "Dehya",
+      "slug": "dehya",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/dehya_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/dehya_icon.webp"
+    },
+    {
+      "name": "Diluc",
+      "slug": "diluc",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/diluc_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/diluc_icon.webp"
+    },
+    {
+      "name": "Diona",
+      "slug": "diona",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/diona_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/diona_icon.webp"
+    },
+    {
+      "name": "Dori",
+      "slug": "dori",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/dori_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/dori_icon.webp"
+    },
+    {
+      "name": "Durin",
+      "slug": "durin",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/durin_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/durin_icon.webp"
+    },
+    {
+      "name": "Emilie",
+      "slug": "emilie",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/emilie_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/emilie_icon.webp"
+    },
+    {
+      "name": "Escoffier",
+      "slug": "escoffier",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/escoffier_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/escoffier_icon.webp"
+    },
+    {
+      "name": "Eula",
+      "slug": "eula",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/eula_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/eula_icon.webp"
+    },
+    {
+      "name": "Faruzan",
+      "slug": "faruzan",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/faruzan_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/faruzan_icon.webp"
+    },
+    {
+      "name": "Fischl",
+      "slug": "fischl",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/fischl_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/fischl_icon.webp"
+    },
+    {
+      "name": "Flins",
+      "slug": "flins",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/flins_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/flins_icon.webp"
+    },
+    {
+      "name": "Freminet",
+      "slug": "freminet",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/freminet_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/freminet_icon.webp"
+    },
+    {
+      "name": "Furina",
+      "slug": "furina",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/furina_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/furina_icon.webp"
+    },
+    {
+      "name": "Gaming",
+      "slug": "gaming",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/gaming_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/gaming_icon.webp"
+    },
+    {
+      "name": "Ganyu",
+      "slug": "ganyu",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/ganyu_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/ganyu_icon.webp"
+    },
+    {
+      "name": "Gorou",
+      "slug": "gorou",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/gorou_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/gorou_icon.webp"
+    },
+    {
+      "name": "Hu Tao",
+      "slug": "hu-tao",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/hu-tao_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/hu-tao_icon.webp"
+    },
+    {
+      "name": "Iansan",
+      "slug": "iansan",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/iansan_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/iansan_icon.webp"
+    },
+    {
+      "name": "Ifa",
+      "slug": "ifa",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/ifa_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/ifa_icon.webp"
+    },
+    {
+      "name": "Illuga",
+      "slug": "illuga",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/illuga_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/illuga_icon.webp"
+    },
+    {
+      "name": "Ineffa",
+      "slug": "ineffa",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/ineffa_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/ineffa_icon.webp"
+    },
+    {
+      "name": "Jahoda",
+      "slug": "jahoda",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/jahoda_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/jahoda_icon.webp"
+    },
+    {
+      "name": "Jean",
+      "slug": "jean",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/jean_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/jean_icon.webp"
+    },
+    {
+      "name": "Kachina",
+      "slug": "kachina",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/kachina_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/kachina_icon.webp"
+    },
+    {
+      "name": "Kaedehara Kazuha",
+      "slug": "kaedehara-kazuha",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/kaedehara-kazuha_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/kaedehara-kazuha_icon.webp"
+    },
+    {
+      "name": "Kaeya",
+      "slug": "kaeya",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/kaeya_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/kaeya_icon.webp"
+    },
+    {
+      "name": "Kamisato Ayaka",
+      "slug": "kamisato-ayaka",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/kamisato-ayaka_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/kamisato-ayaka_icon.webp"
+    },
+    {
+      "name": "Kamisato Ayato",
+      "slug": "kamisato-ayato",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/kamisato-ayato_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/kamisato-ayato_icon.webp"
+    },
+    {
+      "name": "Kaveh",
+      "slug": "kaveh",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/kaveh_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/kaveh_icon.webp"
+    },
+    {
+      "name": "Keqing",
+      "slug": "keqing",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/keqing_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/keqing_icon.webp"
+    },
+    {
+      "name": "Kinich",
+      "slug": "kinich",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/kinich_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/kinich_icon.webp"
+    },
+    {
+      "name": "Kirara",
+      "slug": "kirara",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/kirara_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/kirara_icon.webp"
+    },
+    {
+      "name": "Klee",
+      "slug": "klee",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/klee_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/klee_icon.webp"
+    },
+    {
+      "name": "Kujou Sara",
+      "slug": "kujou-sara",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/kujou-sara_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/kujou-sara_icon.webp"
+    },
+    {
+      "name": "Kuki Shinobu",
+      "slug": "kuki-shinobu",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/kuki-shinobu_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/kuki-shinobu_icon.webp"
+    },
+    {
+      "name": "Lan Yan",
+      "slug": "lan-yan",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/lan-yan_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/lan-yan_icon.webp"
+    },
+    {
+      "name": "Lauma",
+      "slug": "lauma",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/lauma_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/lauma_icon.webp"
+    },
+    {
+      "name": "Layla",
+      "slug": "layla",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/layla_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/layla_icon.webp"
+    },
+    {
+      "name": "Linnea",
+      "slug": "linnea",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/linnea_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/linnea_icon.webp"
+    },
+    {
+      "name": "Lisa",
+      "slug": "lisa",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/lisa_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/lisa_icon.webp"
+    },
+    {
+      "name": "Lohen",
+      "slug": "lohen",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/lohen_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/lohen_icon.webp"
+    },
+    {
+      "name": "Lynette",
+      "slug": "lynette",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/lynette_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/lynette_icon.webp"
+    },
+    {
+      "name": "Lyney",
+      "slug": "lyney",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/lyney_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/lyney_icon.webp"
+    },
+    {
+      "name": "Mavuika",
+      "slug": "mavuika",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/mavuika_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/mavuika_icon.webp"
+    },
+    {
+      "name": "Mika",
+      "slug": "mika",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/mika_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/mika_icon.webp"
+    },
+    {
+      "name": "Mitya",
+      "slug": "mitya",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/mitya_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/mitya_icon.webp"
+    },
+    {
+      "name": "Mona",
+      "slug": "mona",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/mona_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/mona_icon.webp"
+    },
+    {
+      "name": "Mualani",
+      "slug": "mualani",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/mualani_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/mualani_icon.webp"
+    },
+    {
+      "name": "Nahida",
+      "slug": "nahida",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/nahida_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/nahida_icon.webp"
+    },
+    {
+      "name": "Navia",
+      "slug": "navia",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/navia_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/navia_icon.webp"
+    },
+    {
+      "name": "Nefer",
+      "slug": "nefer",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/nefer_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/nefer_icon.webp"
+    },
+    {
+      "name": "Neuvillette",
+      "slug": "neuvillette",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/neuvillette_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/neuvillette_icon.webp"
+    },
+    {
+      "name": "Nicole",
+      "slug": "nicole",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/nicole_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/nicole_icon.webp"
+    },
+    {
+      "name": "Nilou",
+      "slug": "nilou",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/nilou_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/nilou_icon.webp"
+    },
+    {
+      "name": "Ningguang",
+      "slug": "ningguang",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/ningguang_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/ningguang_icon.webp"
+    },
+    {
+      "name": "Noelle",
+      "slug": "noelle",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/noelle_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/noelle_icon.webp"
+    },
+    {
+      "name": "Odette",
+      "slug": "odette",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/odette_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/odette_icon.webp"
+    },
+    {
+      "name": "Ororon",
+      "slug": "ororon",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/ororon_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/ororon_icon.webp"
+    },
+    {
+      "name": "Prune",
+      "slug": "prune",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/prune_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/prune_icon.webp"
+    },
+    {
+      "name": "Qiqi",
+      "slug": "qiqi",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/qiqi_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/qiqi_icon.webp"
+    },
+    {
+      "name": "Raiden Shogun",
+      "slug": "raiden-shogun",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/raiden-shogun_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/raiden-shogun_icon.webp"
+    },
+    {
+      "name": "Razor",
+      "slug": "razor",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/razor_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/razor_icon.webp"
+    },
+    {
+      "name": "Rosaria",
+      "slug": "rosaria",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/rosaria_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/rosaria_icon.webp"
+    },
+    {
+      "name": "Sandrone",
+      "slug": "sandrone",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/sandrone_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/sandrone_icon.webp"
+    },
+    {
+      "name": "Sangonomiya Kokomi",
+      "slug": "sangonomiya-kokomi",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/sangonomiya-kokomi_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/sangonomiya-kokomi_icon.webp"
+    },
+    {
+      "name": "Sayu",
+      "slug": "sayu",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/sayu_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/sayu_icon.webp"
+    },
+    {
+      "name": "Sethos",
+      "slug": "sethos",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/sethos_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/sethos_icon.webp"
+    },
+    {
+      "name": "Shenhe",
+      "slug": "shenhe",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/shenhe_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/shenhe_icon.webp"
+    },
+    {
+      "name": "Shikanoin Heizou",
+      "slug": "shikanoin-heizou",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/shikanoin-heizou_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/shikanoin-heizou_icon.webp"
+    },
+    {
+      "name": "Sigewinne",
+      "slug": "sigewinne",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/sigewinne_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/sigewinne_icon.webp"
+    },
+    {
+      "name": "Skirk",
+      "slug": "skirk",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/skirk_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/skirk_icon.webp"
+    },
+    {
+      "name": "Sucrose",
+      "slug": "sucrose",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/sucrose_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/sucrose_icon.webp"
+    },
+    {
+      "name": "Tartaglia",
+      "slug": "tartaglia",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/tartaglia_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/tartaglia_icon.webp"
+    },
+    {
+      "name": "Thoma",
+      "slug": "thoma",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/thoma_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/thoma_icon.webp"
+    },
+    {
+      "name": "Tighnari",
+      "slug": "tighnari",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/tighnari_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/tighnari_icon.webp"
+    },
+    {
+      "name": "Traveler Anemo",
+      "slug": "traveler-anemo",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/traveler-anemo_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/traveler-anemo_icon.webp"
+    },
+    {
+      "name": "Traveler Cryo",
+      "slug": "traveler-cryo",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/traveler-cryo_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/traveler-cryo_icon.webp"
+    },
+    {
+      "name": "Traveler Dendro",
+      "slug": "traveler-dendro",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/traveler-dendro_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/traveler-dendro_icon.webp"
+    },
+    {
+      "name": "Traveler Electro",
+      "slug": "traveler-electro",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/traveler-electro_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/traveler-electro_icon.webp"
+    },
+    {
+      "name": "Traveler Geo",
+      "slug": "traveler-geo",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/traveler-geo_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/traveler-geo_icon.webp"
+    },
+    {
+      "name": "Traveler Hydro",
+      "slug": "traveler-hydro",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/traveler-hydro_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/traveler-hydro_icon.webp"
+    },
+    {
+      "name": "Traveler Pyro",
+      "slug": "traveler-pyro",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/traveler-pyro_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/traveler-pyro_icon.webp"
+    },
+    {
+      "name": "Valeriy",
+      "slug": "valeriy",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/valeriy_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/valeriy_icon.webp"
+    },
+    {
+      "name": "Varesa",
+      "slug": "varesa",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/varesa_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/varesa_icon.webp"
+    },
+    {
+      "name": "Varka",
+      "slug": "varka",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/varka_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/varka_icon.webp"
+    },
+    {
+      "name": "Venti",
+      "slug": "venti",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/venti_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/venti_icon.webp"
+    },
+    {
+      "name": "Vesna",
+      "slug": "vesna",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/vesna_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/vesna_icon.webp"
+    },
+    {
+      "name": "Vodyanitsa",
+      "slug": "vodyanitsa",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/vodyanitsa_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/vodyanitsa_icon.webp"
+    },
+    {
+      "name": "Wanderer",
+      "slug": "wanderer",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/wanderer_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/wanderer_icon.webp"
+    },
+    {
+      "name": "Wriothesley",
+      "slug": "wriothesley",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/wriothesley_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/wriothesley_icon.webp"
+    },
+    {
+      "name": "Xiangling",
+      "slug": "xiangling",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/xiangling_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/xiangling_icon.webp"
+    },
+    {
+      "name": "Xianyun",
+      "slug": "xianyun",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/xianyun_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/xianyun_icon.webp"
+    },
+    {
+      "name": "Xiao",
+      "slug": "xiao",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/xiao_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/xiao_icon.webp"
+    },
+    {
+      "name": "Xilonen",
+      "slug": "xilonen",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/xilonen_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/xilonen_icon.webp"
+    },
+    {
+      "name": "Xingqiu",
+      "slug": "xingqiu",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/xingqiu_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/xingqiu_icon.webp"
+    },
+    {
+      "name": "Xinyan",
+      "slug": "xinyan",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/xinyan_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/xinyan_icon.webp"
+    },
+    {
+      "name": "Yae Miko",
+      "slug": "yae-miko",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/yae-miko_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/yae-miko_icon.webp"
+    },
+    {
+      "name": "Yanfei",
+      "slug": "yanfei",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/yanfei_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/yanfei_icon.webp"
+    },
+    {
+      "name": "Yaoyao",
+      "slug": "yaoyao",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/yaoyao_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/yaoyao_icon.webp"
+    },
+    {
+      "name": "Yelan",
+      "slug": "yelan",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/yelan_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/yelan_icon.webp"
+    },
+    {
+      "name": "Yoimiya",
+      "slug": "yoimiya",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/yoimiya_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/yoimiya_icon.webp"
+    },
+    {
+      "name": "Yumemizuki Mizuki",
+      "slug": "yumemizuki-mizuki",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/yumemizuki-mizuki_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/yumemizuki-mizuki_icon.webp"
+    },
+    {
+      "name": "Yun Jin",
+      "slug": "yun-jin",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/yun-jin_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/yun-jin_icon.webp"
+    },
+    {
+      "name": "Zhongli",
+      "slug": "zhongli",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/zhongli_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/zhongli_icon.webp"
+    },
+    {
+      "name": "Zibai",
+      "slug": "zibai",
+      "card": "https://cdn.prydwen.gg/images/genshin-impact/characters/zibai_card.webp",
+      "icon": "https://cdn.prydwen.gg/images/genshin-impact/characters/zibai_icon.webp"
+    }
+  ]
+}
