@@ -1,8 +1,7 @@
 # Pity Count
 
-Pencatat dan penampil riwayat wish **Genshin Impact** dengan tampilan terinspirasi **HoYoLab HSR Warp Records**. Satu halaman, tanpa login, dan seluruh data tersimpan lokal di browser.
+Pencatat dan penampil riwayat wish **Genshin Impact** d
 
-> Status: v0.3.0. Tampilan HSR-style dengan tabs banner, recent 5★, riwayat 5★, indikator warna angka pity, default semua rarity, ikon/splash Genshin dari CDN, helper import Windows, dan backup lokal.
 
 ## Daftar Isi
 
