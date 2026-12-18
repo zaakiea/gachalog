@@ -246,34 +246,8 @@ Jalur import dengan authkey asli tetap disarankan untuk diuji langsung pada akun
 - Jalur sukses import dengan authkey asli tetap perlu diuji pada akun pengguna.
 - Data hilang jika IndexedDB browser dibersihkan dan tidak ada backup.
 
-## Roadmap
-
-- [x] Scaffold Next.js, TypeScript, dan Tailwind
-- [x] Satu halaman Wish History
-- [x] Dexie dan penyimpanan lokal
-- [x] Import authkey dengan dedupe
-- [x] Input wish manual dan multi-UID
-- [x] Pencarian, filter, sorting, dan pagination
-- [x] Backup JSON dan hapus data
-- [x] Helper PowerShell bawaan
-- [x] Persistent storage dan pesan error penyimpanan
-- [x] Tampilan terinspirasi HSR: kosmik, paper sheet, header, tabs
-- [x] Recent 5★, Riwayat 5★, pull count, dan current pity
-- [x] Default semua rarity dengan filter 5★, 4★, dan 3★
-- [x] Highlight aksen dan tint rarity pada daftar wish
-- [x] Indikator warna angka pity pada ringkasan dan riwayat 5★
-- [x] Gambar karakter Prydwen dan ikon weapon Enka dari CDN
-- [ ] Uji import dengan authkey asli
-- [ ] Audit keyboard dan cross-browser
-- [ ] Ekspor CSV
-- [ ] Opsi backup replace
-- [ ] Enkripsi backup dengan passphrase
-- [ ] Panduan deploy opsional
 
 ## Disclaimer
 
 Proyek ini adalah alat penggemar dan tidak berafiliasi dengan HoYoverse. Genshin Impact, nama karakter, senjata, ikon, splash art, dan aset game adalah milik HoYoverse. Gambar karakter ditampilkan melalui CDN Prydwen, ikon weapon melalui Enka Network, dan tidak diklaim sebagai milik proyek ini.
 
-## Lisensi
-
-Lisensi proyek belum ditentukan. Tetapkan lisensi sebelum distribusi publik.
