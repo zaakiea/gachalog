@@ -43,18 +43,6 @@ Pencatat dan penampil riwayat wish **Genshin Impact** d
 - **Hapus data** dengan dialog konfirmasi.
 - **Responsive**: mobile full-width dan desktop menggunakan lebar penuh hingga 1440px.
 
-## Di Luar Cakupan
-
-Versi ini sengaja tidak menghitung:
-
-- Status 50/50, guaranteed, fate point, dan Capturing Radiance.
-- Featured item, jadwal banner, statistik per versi game, dan win/lose 50/50.
-- Simulasi probabilitas pity atau rate 5★.
-- Grafik tren statistik, rata-rata pity, atau analisis lanjutan.
-- Login, cloud sync, atau database server.
-- Helper untuk Android dan iOS.
-
-Pull count dan progress pity dihitung dari riwayat yang tersimpan, bukan dari data resmi HoYoverse.
 
 ## Teknologi
 
